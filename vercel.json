@@ -1,0 +1,6 @@
+{
+  "functions": {
+    "src/app/api/pipeline/**": { "maxDuration": 300 },
+    "src/app/api/download/**": { "maxDuration": 30 }
+  }
+}
